@@ -1,19 +1,29 @@
-# 💤 boboi-or-sleep
+# 💤 BoBoi-or-Sleep
 
-**Balancing Game Time & Sleep Time – Where Fun Meets Rest.**
+<div align="center">
 
-![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue.svg)
-![Pygame](https://img.shields.io/badge/Pygame-2.x-9cf.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![GitHub Issues](https://img.shields.io/github/issues/KiandrAHD/boboi-or-sleep.svg)
-![GitHub Stars](https://img.shields.io/github/stars/KiandrAHD/boboi-or-sleep.svg?style=social)
+```
+  ____        ____        _                 ____  _                 
+ | __ )  ___ | __ )  ___ (_)     ___  _ __ / ___|| | ___  ___ _ __  
+ |  _ \ / _ \|  _ \ / _ \| |____/ _ \| '__|\___ \| |/ _ \/ _ \ '_ \ 
+ | |_) | (_) | |_) | (_) | |___| (_) | |    ___) | |  __/  __/ |_) |
+ |____/ \___/|____/ \___/|_|    \___/|_|   |____/|_|\___|\___| .__/ 
+                                                             |_|    
+```
 
-A fun interactive mini-game / decision-making utility that helps you balance productive-fun time against rest & sleep routines. Watch a sleepy character drift off with animated "Zzz…" while you decide: *BoBoi* (play) or *Sleep* 😴
+**⚡ Modern Terminal UI (TUI) for Balancing Developer Productivity & Restful Sleep 😴**
+
+[![Python Version](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Rich](https://img.shields.io/badge/UI-Rich_Terminal-magenta?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://github.com/Textualize/rich)
+[![Architecture](https://img.shields.io/badge/Architecture-Modular_Clean-green?style=for-the-badge)](https://github.com/KiandrAHD/boboi-or-sleep)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20|%20macOS%20|%20Linux-lightgrey?style=for-the-badge)](https://github.com/KiandrAHD/boboi-or-sleep)
+
+</div>
 
 ---
 
 ## 🌐 Language / Bahasa
-
 - [🇬🇧 English](#-english)
 - [🇮🇩 Bahasa Indonesia](#-bahasa-indonesia)
 
@@ -23,40 +33,32 @@ A fun interactive mini-game / decision-making utility that helps you balance pro
 
 ## 📖 Overview
 
-**boboi-or-sleep** (aka *"BoBoi / Play or Sleep"*) is a playful desktop experiment built with **Python + Pygame**. It visualizes the eternal struggle between wanting to keep playing and the need to rest.
+**BoBoi-or-Sleep** is a modern Terminal User Interface (TUI) utility built with **Python** and **Rich**. It is designed for developers, hackers, and gamers who need an aesthetic and interactive companion to balance screen time, pomodoro rest breaks, and sleep routines.
 
-The current demo renders a cute character with closed eyes drifting to sleep, while animated "Z z z…" text floats upward – a relaxing, minimal animation loop at 60 FPS.
-
-The long-term vision: turn this into a full mini-game where **your choices** decide whether the character (or you) keeps playing or goes to sleep – with timers, scoring, and activity logs.
+Featuring a real-time ASCII sleeping avatar with dynamic floating `"Z z z..."` particle animations, live countdown timers, randomized developer wellness tips, and graceful signal handling.
 
 ## ✨ Key Features
 
-- 🎮 **Interactive decision-making** – choose between "BoBoi" (play) or "Sleep" (future scope)
-- 🎨 **Fun animations & visuals** – hand-drawn vector-style character (circles & arcs) via Pygame
-- ⏱️ **Smooth 60 FPS loop** – relaxing infinite animation of floating "Zzz"
-- 💤 **Sleep-themed UI** – cozy dark background with soft pastel colors
-- 🔧 **Lightweight & hackable** – single-file demo, easy to extend
+- 🖥️ **Modern Hacker/Dev TUI:** Beautiful panels and color palettes (Catppuccin Mocha / Cyberpunk) rendered via `rich.live.Live`.
+- 💤 **Real-Time ASCII Sleep Animation:** Multi-frame character expressions with floating *Zzz* physics.
+- ⏱️ **Flexible Timers & Countdown:** Built-in presets (Pomodoro, Power Nap, Standard Sleep) and custom duration parser (`25m`, `1h`, `45s`).
+- 💡 **Developer Wellness Tips:** Randomized health & coding ergonomics tips rotated during rest sessions.
+- 📦 **Clean Modular Architecture:** Strict separation of concerns (`config.py`, `utils.py`, `ui.py`, `main.py`) with 100% Type Hinting and Google-style docstrings.
+- ⚡ **Graceful Exit:** Safe termination on `Ctrl+C` with a session summary report.
 
-## 🧰 Tech Stack & Prerequisites
+---
 
-- **Language:** Python 3.8+
-- **Library:** Pygame 2.x
-- **Tooling:** pip / venv (recommended)
+## 🧰 Tech Stack
 
-| Dependency | Version |
-| ---------- | ------- |
-| Python     | 3.8+    |
-| Pygame     | 2.0+    |
+| Component | Technology |
+| :--- | :--- |
+| **Language** | Python 3.8+ |
+| **TUI Framework** | [Rich](https://github.com/Textualize/rich) `>=13.7.0` |
+| **Packaging** | PyInstaller |
 
-## 🕹️ How to Use
+---
 
-| Action                    | Result                                 |
-| ------------------------- | -------------------------------------- |
-| Close the window (X)      | Quits the game                         |
-| Watch the animation       | Character sleeps, "Zzz" floats upward  |
-| (Future) Press SPACE      | Toggle between "BoBoi" and "Sleep"     |
-
-## 🛠️ Installation & Getting Started
+## 🛠️ Installation
 
 ### 1. Clone the repository
 ```bash
@@ -64,62 +66,81 @@ git clone https://github.com/KiandrAHD/boboi-or-sleep.git
 cd boboi-or-sleep
 ```
 
-### 2. (Recommended) Create a virtual environment
+### 2. (Recommended) Create & Activate Virtual Environment
 ```bash
+# Windows
 python -m venv venv
-```
-
-**Windows:**
-```bash
 venv\Scripts\activate
-```
 
-**macOS / Linux:**
-```bash
+# macOS / Linux
+python3 -m venv venv
 source venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-> *If a `requirements.txt` doesn't exist yet, install Pygame directly:* `pip install pygame`
+---
 
-### 4. Run the game
+## 🚀 Usage
+
+### 1. Interactive Menu
+Simply launch the application to open the interactive selection menu:
 ```bash
-python boboi.py
+python main.py
 ```
+
+### 2. Command-Line Arguments
+You can also launch specific modes directly:
+
+```bash
+# Set a 25-minute Pomodoro rest session
+python main.py -t 25m
+
+# Set a 1-hour sleep session
+python main.py -t 1h
+
+# Infinite sleep mode (runs until Ctrl+C)
+python main.py -i
+
+# Custom frame rate (FPS)
+python main.py -t 20m --fps 15
+```
+
+---
+
+## 📦 Deployment / Build Standalone `.exe`
+
+To compile this application into a standalone single-file Windows executable (`.exe`):
+
+```bash
+pyinstaller --onefile --name "boboi-or-sleep" --console --clean main.py
+```
+> The compiled binary will be available in the `dist/` directory.
+
+---
 
 ## 📁 Project Structure
 
 ```
 boboi-or-sleep/
 │
-├── boboi.py             # Main Pygame script (animation loop)
-├── requirements.txt     # Python dependencies (optional)
-├── README.md            # This file
-└── assets/              # (Future) images, sounds, fonts
-    ├── images/          # Sprites & backgrounds
-    ├── sounds/          # Sound effects & music
-    └── fonts/           # Custom fonts
+├── config.py            # Themes, color palettes, ASCII art frames & constants
+├── utils.py             # Type-hinted helper functions, time parsers & wellness tips
+├── ui.py                # Rich layouts, panels, progress bars & live frame builders
+├── main.py              # CLI entrypoint, argument parser & live loop controller
+├── boboi.py             # Backward-compatibility alias launcher
+├── requirements.txt     # Production dependencies
+└── README.md            # Comprehensive project documentation
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to submit issues, feature requests, or pull requests.
-
-1. Fork the repo
-2. Create your feature branch (`git checkout -b feature/awesome-idea`)
-3. Commit your changes (`git commit -m 'Add some awesome idea'`)
-4. Push to the branch (`git push origin feature/awesome-idea`)
-5. Open a Pull Request
+---
 
 ## 📜 License
 
-This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
-
-**Author:** [KiandrAHD](https://github.com/KiandrAHD) 🚀
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
 ---
 
@@ -127,100 +148,62 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## 📖 Ikhtisar
 
-**boboi-or-sleep** (alias *"BoBoi / Main atau Tidur"*) adalah eksperimen desktop yang menyenangkan, dibangun dengan **Python + Pygame**. Program ini menggambarkan perjuangan abadi antara keinginan untuk terus bermain dengan kebutuhan untuk beristirahat.
+**BoBoi-or-Sleep** adalah aplikasi Terminal User Interface (TUI) modern yang dibangun menggunakan **Python** dan library **Rich**. Didesain khusus untuk para developer, programmer, dan gamer yang membutuhkan asisten istirahat interaktif berpenampilan aesthetic untuk menyeimbangkan waktu coding dengan waktu tidur/istirahat.
 
-Demo saat ini menampilkan karakter lucu dengan mata terpejam yang tertidur, dengan animasi teks "Z z z…" yang melayang ke atas – animasi loop yang santai dan minimalis pada 60 FPS.
-
-Visi jangka panjangnya: mengubah ini menjadi mini-game lengkap di mana **pilihan Anda** menentukan apakah karakter (atau Anda) terus bermain atau pergi tidur – lengkap dengan timer, skor, dan log aktivitas.
+Dilengkapi animasi real-time avatar tidur ASCII dengan partikel melayang *"Z z z..."*, timer countdown interaktif, tips kesehatan ngoding, dan penanganan sinyal `Ctrl+C` yang rapi.
 
 ## ✨ Fitur Utama
 
-- 🎮 **Pengambilan keputusan interaktif** – pilih antara "BoBoi" (main) atau "Tidur" (ruang lingkup masa depan)
-- 🎨 **Animasi & visual yang seru** – karakter bergaya vektor buatan tangan (lingkaran & busur) via Pygame
-- ⏱️ **Loop 60 FPS yang mulus** – animasi tanpa batas dari "Zzz" yang melayang
-- 💤 **Tampilan bertema tidur** – latar gelap yang nyaman dengan warna pastel lembut
-- 🔧 **Ringan & mudah dimodifikasi** – demo satu file, mudah dikembangkan
+- 🖥️ **Tampilan Terminal Modern:** Panel dan palet warna bergaya Catppuccin / Cyberpunk bertenaga `rich.live.Live`.
+- 💤 **Animasi Real-Time Avatar Tidur:** Variasi ekspresi wajah dan efek *Zzz* melayang dinamis.
+- ⏱️ **Timer & Countdown Fleksibel:** Preset siap pakai (Pomodoro 5 Menit, Power Nap 20 Menit, Sleep Mode 30 Menit) atau durasi kustom (`25m`, `1h`, `45s`).
+- 💡 **Developer Wellness Tips:** Tips kesehatan mata dan ergonomis ngoding yang berganti otomatis.
+- 📦 **Arsitektur Modular:** Kode terstruktur rapi (`config.py`, `utils.py`, `ui.py`, `main.py`) dengan Type Hinting lengkap dan Docstrings standar industri.
+- ⚡ **Graceful Shutdown:** Ringkasan sesi istirahat otomatis saat ditekan `Ctrl+C`.
 
-## 🧰 Tech Stack & Prasyarat
+---
 
-- **Bahasa:** Python 3.8+
-- **Library:** Pygame 2.x
-- **Perkakas:** pip / venv (disarankan)
+## 🛠️ Panduan Instalasi & Menjalankan
 
-| Dependensi | Versi   |
-| ---------- | ------- |
-| Python     | 3.8+    |
-| Pygame     | 2.0+    |
-
-## 🕹️ Cara Menggunakan
-
-| Aksi                      | Hasil                                  |
-| ------------------------- | --------------------------------------- |
-| Tutup jendela (X)         | Keluar dari permainan                   |
-| Tonton animasinya         | Karakter tertidur, "Zzz" melayang ke atas |
-| (Masa depan) Tekan SPASI  | Beralih antara "BoBoi" dan "Tidur"       |
-
-## 🛠️ Instalasi & Memulai
-
-### 1. Klon repositori
 ```bash
+# 1. Klon repository
 git clone https://github.com/KiandrAHD/boboi-or-sleep.git
 cd boboi-or-sleep
-```
 
-### 2. (Disarankan) Buat virtual environment
-```bash
+# 2. Buat & aktifkan virtual environment (Opsional tapi disarankan)
 python -m venv venv
-```
+venv\Scripts\activate  # Untuk Windows
 
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-**macOS / Linux:**
-```bash
-source venv/bin/activate
-```
-
-### 3. Instal dependensi
-```bash
+# 3. Install dependensi
 pip install -r requirements.txt
+
+# 4. Jalankan program
+python main.py
 ```
 
-> *Jika `requirements.txt` belum ada, instal Pygame langsung:* `pip install pygame`
-
-### 4. Jalankan permainan
+### Opsi CLI Cepat:
 ```bash
-python boboi.py
+# Istirahat 20 menit
+python main.py -t 20m
+
+# Mode tidur tanpa batas
+python main.py -i
 ```
 
-## 📁 Struktur Proyek
+---
 
-```
-boboi-or-sleep/
-│
-├── boboi.py             # Skrip utama Pygame (looping animasi)
-├── requirements.txt     # Dependensi Python (opsional)
-├── README.md            # File ini
-└── assets/              # (Masa depan) gambar, suara, font
-    ├── images/          # Sprite & latar belakang
-    ├── sounds/          # Efek suara & musik
-    └── fonts/           # Font kustom
+## 📦 Build Menjadi File `.exe` (PyInstaller)
+
+Jalankan satu baris perintah berikut untuk mengubah script menjadi file executable tunggal:
+
+```bash
+pyinstaller --onefile --name "boboi-or-sleep" --console --clean main.py
 ```
 
-## 🤝 Berkontribusi
+File `.exe` siap pakai akan otomatis dibuat di dalam folder `dist/`.
 
-Kontribusi sangat diterima! Jangan ragu untuk mengajukan isu, permintaan fitur, atau pull request.
-
-1. Fork repositori
-2. Buat branch fitur Anda (`git checkout -b fitur/ide-keren`)
-3. Commit perubahan Anda (`git commit -m 'Tambahkan ide keren'`)
-4. Push ke branch (`git push origin fitur/ide-keren`)
-5. Buka Pull Request
+---
 
 ## 📜 Lisensi
 
-Proyek ini dilisensikan di bawah **Lisensi MIT** – lihat file [LICENSE](LICENSE) untuk detailnya.
-
-**Penulis:** [KiandrAHD](https://github.com/KiandrAHD) 🚀
+Proyek ini dilisensikan di bawah **MIT License**. Dibuat oleh **[KiandrAHD](https://github.com/KiandrAHD)** 🚀
